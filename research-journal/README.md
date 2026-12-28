@@ -8,3 +8,5 @@
 6. **Next investigation.** [Can the changed document still be protected?](https://aegistheshield.com/#engineering) Look for evidence that the decision can still change before the first read.
 
 Version 0.1.0 provides the table, its arithmetic and a separate unmeasured scorecard. Independent checks of the published table and critiques of the measurement rules are welcome.
+
+[Chapter 06](https://www.linkedin.com/feed/update/urn:li:activity:7543196165312442368/) invited readers to check the arithmetic. Version 0.2.0 adds a [checklist](../evaluation/CHECKLIST.md) for a different question. What evidence would the reader need before interpreting an outcome? All three outcomes remain unmeasured in the supplied examples.

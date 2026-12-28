@@ -4,7 +4,11 @@
 
 Kalyan Dhar framed this research question and directs Aegis. AI agents assisted with engineering, analysis and documentation. [Research journal](https://aegistheshield.com/) · [Hypothesis](HYPOTHESIS.md) · [Architecture](architecture/README.md) · [Contribute](CONTRIBUTING.md)
 
-## Check a result in under a minute
+## What evidence is missing?
+
+Version 0.2.0 adds a [six-question checklist](evaluation/CHECKLIST.md). Run `python3 -m evaluation.readiness` to see which evidence is missing or unknown. The supplied form is blank. The checker cannot validate the evidence or decide whether a defense works.
+
+## Reproduce the published delay scores
 
 Use Python 3.10 or later. Run these commands from the repository root. Everything runs locally with the standard library. No model, account, network access or installation is required to run the checks.
 
@@ -25,7 +29,7 @@ The selected rule looked strong on the original three. Its mean delay cost rose 
 
 ## What remains open
 
-The [engineering question](https://aegistheshield.com/#engineering) concerns a document that changes during approval. Is there still time to protect the revision? The second command starts from an [empty scorecard](examples/unmeasured.json). The three outcomes are unmeasured. An unknown stays unknown.
+The [engineering question](https://aegistheshield.com/#engineering) concerns a document that changes during approval. Is there still time to protect the revision? The scorecard command starts from an [empty scorecard](examples/unmeasured.json). The three outcomes are unmeasured. An unknown stays unknown.
 
 | I want to… | Start here |
 | --- | --- |
