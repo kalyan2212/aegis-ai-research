@@ -2,7 +2,7 @@
 
 **Can a defender learn faster than an independently adapting AI, prevent more first unauthorized actions, and still let people finish their work on time?**
 
-Kalyan Dhar framed this research question and directs Aegis. AI agents assisted with engineering, analysis and documentation. [Research journal](https://aegistheshield.com/) · [Hypothesis](HYPOTHESIS.md) · [Architecture](architecture/README.md) · [Contribute](CONTRIBUTING.md)
+Kalyan Dhar framed this research question and directs Aegis. AI agents assisted with engineering, analysis and documentation. [Compare adaptive AI defenses](https://aegistheshield.com/participate/) · [Research journal](https://aegistheshield.com/) · [Hypothesis](HYPOTHESIS.md) · [Architecture](architecture/README.md) · [Contribute](CONTRIBUTING.md)
 
 ## What evidence is missing?
 
