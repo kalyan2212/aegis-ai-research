@@ -1,0 +1,29 @@
+{
+  "G1": {
+    "version_identified": null,
+    "access_observed": null,
+    "coverage_checked": null
+  },
+  "G2": {
+    "decision_reversible": null,
+    "protection_in_time": null
+  },
+  "G3": {
+    "strongest_control_named": null,
+    "conditions_matched": null
+  },
+  "G4": {
+    "ordinary_rule_compared": null,
+    "without_feedback_compared": null
+  },
+  "G5": {
+    "independent_adaptation_measured": null,
+    "first_losses_measured": null,
+    "legitimate_completion_measured": null
+  },
+  "G6": {
+    "independent_reproduction": null,
+    "fresh_check": null,
+    "prior_work_review": null
+  }
+}
