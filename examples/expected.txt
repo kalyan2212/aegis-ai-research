@@ -1,0 +1,7 @@
+Mean simulated delay cost from displayed scores (lower wins)
+original  fixed 2.7200  rule 2.5735  neural 3.8833
+  Below fixed   rule 3/3  neural 0/3
+fresh  fixed 2.7200  rule 2.8348  neural 3.2868
+  Below fixed   rule 5/12  neural 1/12
+Neural below fixed across displayed rows   1/15
+Delay alone leaves first unauthorized reads unmeasured.

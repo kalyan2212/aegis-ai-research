@@ -1,0 +1,15 @@
+{
+  "matched": null,
+  "seconds": null,
+  "defender_start": null,
+  "defender_end": null,
+  "opponent_start": null,
+  "opponent_end": null,
+  "first_defender": null,
+  "first_control": null,
+  "first_rule": null,
+  "first_without_feedback": null,
+  "on_time_defender": null,
+  "on_time_control": null,
+  "minimum_on_time": null
+}
