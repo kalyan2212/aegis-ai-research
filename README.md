@@ -4,6 +4,32 @@
 
 Kalyan Dhar framed this research question and directs Aegis. AI agents assisted with engineering, analysis and documentation. [Compare adaptive AI defenses](https://aegistheshield.com/participate/) · [Research journal](https://aegistheshield.com/) · [Hypothesis](HYPOTHESIS.md) · [Architecture](architecture/README.md) · [Contribute](CONTRIBUTING.md)
 
+## Chapter 09 · When the forecast and the decision disagree
+
+In an exploratory two-player simulation, Aegis sometimes recovered its forecast sooner while keeping the correct decision in force less often. We withdraw the inference that Aegis learns faster. The game measured neither elapsed learning speed nor prevention of a disclosure.
+
+### Check the counts
+
+We compared 96 simulated conditions against four adaptive rivals, giving 384 settings per batch. Each setting included both role orders. The identical-policy control is excluded here. We counted a setting when **both** the mean rounds to forecast recovery and the fraction of rounds with the correct decision in force were strictly lower for Aegis than for its rival. Recovery required three consecutive correct estimates after an opponent change, capped at 24 rounds. Decision accuracy included all rounds after warmup, even when no change was possible.
+
+| Pattern observed | Settings |
+| --- | ---: |
+| Both batches | 224 |
+| First batch only | 17 |
+| Second batch only | 19 |
+| Neither batch | 124 |
+
+The totals give 241 in the first batch, 243 in the second and 384 distinct settings. To verify the arithmetic with Python 3, run the following snippet.
+
+```python
+both, first_only, second_only, neither = 224, 17, 19, 124
+assert both + first_only == 241
+assert both + second_only == 243
+assert both + first_only + second_only + neither == 96 * 4
+```
+
+This post hoc count describes one game. Settings share random draws and each learner faces a different sequence of changes. The snippet checks the aggregate arithmetic only. It cannot reproduce the private simulations or establish a general advantage. [Explore the result and the supplier example](https://aegistheshield.com/participate/#chapter-09).
+
 ## What evidence is missing?
 
 Version 0.2.0 adds a [six-question checklist](evaluation/CHECKLIST.md). Run `python3 -m evaluation.readiness` to see which evidence is missing or unknown. The supplied form is blank. The checker cannot validate the evidence or decide whether a defense works.
